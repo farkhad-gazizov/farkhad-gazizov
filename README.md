@@ -12,6 +12,6 @@
 
 ## Аналитика и SQL
 
-[MAU и доля принятых звонков](https://github.com/farkhad-gazizov/educational/blob/main/solutions_to_test_cases/работа_в_postgresql_и_создание_sql_запросов.sql) · [Сессии пользователей](https://github.com/farkhad-gazizov/educational/blob/main/solutions_to_test_cases/топ_5_шаблонов_в_логах.sql) · [Сегментация клиентов](https://github.com/farkhad-gazizov/educational/blob/main/model_building_evaluation_and_improvement/алгоритмы_кластеризации.ipynb)
+[Итоговая работа по PostgreSQL](https://github.com/farkhad-gazizov/educational/blob/main/sql/final_work_sql.sql) · [MAU и доля принятых звонков](https://github.com/farkhad-gazizov/educational/blob/main/solutions_to_test_cases/работа_в_postgresql_и_создание_sql_запросов.sql) · [Сегментация клиентов](https://github.com/farkhad-gazizov/educational/blob/main/model_building_evaluation_and_improvement/алгоритмы_кластеризации.ipynb)
 
 **Инструменты** — Python, pandas, NumPy, scikit-learn, SciPy, Matplotlib, Seaborn, SQL, PostgreSQL.
